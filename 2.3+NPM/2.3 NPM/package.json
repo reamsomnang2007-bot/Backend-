@@ -1,0 +1,19 @@
+{
+  "name": "learning-npm",
+  "version": "1.0.0",
+  "description": "I'm learning about NPM",
+  "license": "ISC",
+  "author": "Somnang",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "inquirer": "^16.0.0",
+    "qr-image": "^3.2.0",
+    "qrcode": "^1.5.4",
+    "super": "^0.2.3",
+    "superheroes": "^3.0.0"
+  }
+}
